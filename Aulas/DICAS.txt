@@ -1,0 +1,15 @@
+//CRIANDO VETOR, INSTANCIANDO e DEFININDO O TAMANHO ----->
+            Funcionario[] funcionarios = new Funcionario[1000];
+
+//CRIANDO MENU
+CONSOLE CLEAR EM CIMA DO MENU PARA LIMPAR A TELA
+CONSOLE.READKEY EM BAIXO PARA "OPÇÃO "INVÁLIDA"
+//CRIAR UMA VARIÁVEL PARA O COMANDO DO MENU - exemplo "string comando = null;"
+
+//CRIAR UM CONTADOR - exemplo: "int quantidadeDeCadastros = 0;"
+//ANTES DE TUDO INSTANCIAR O OBJETO - "funcionarios[quantidadeDeCadastros] = new Funcionario();"
+
+INCREMENTA A QUANTIDADE - exemplo "quantidadeDeCadastros++;"
+
+!A 1º INSTACIA CRIA O ESPAÇO DO VETOR, ENQUANTO A 2º CRIAR O ESPAÇO PARA O OBJETO!
+

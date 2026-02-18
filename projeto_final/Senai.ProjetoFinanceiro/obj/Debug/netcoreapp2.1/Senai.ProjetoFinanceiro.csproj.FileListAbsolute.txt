@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\bin\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\bin\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\bin\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\bin\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\bin\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\obj\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\obj\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\obj\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\obj\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\obj\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_final\Senai.ProjetoFinanceiro\obj\Debug\netcoreapp2.1\Senai.ProjetoFinanceiro.pdb

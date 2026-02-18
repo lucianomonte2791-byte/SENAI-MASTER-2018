@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\bin\Debug\netcoreapp2.1\projeto_pizzaria.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\bin\Debug\netcoreapp2.1\projeto_pizzaria.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\bin\Debug\netcoreapp2.1\projeto_pizzaria.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\bin\Debug\netcoreapp2.1\projeto_pizzaria.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\bin\Debug\netcoreapp2.1\projeto_pizzaria.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\obj\Debug\netcoreapp2.1\projeto_pizzaria.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\obj\Debug\netcoreapp2.1\projeto_pizzaria.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\obj\Debug\netcoreapp2.1\projeto_pizzaria.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\obj\Debug\netcoreapp2.1\projeto_pizzaria.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\obj\Debug\netcoreapp2.1\projeto_pizzaria.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\obj\Debug\netcoreapp2.1\projeto_pizzaria.pdb

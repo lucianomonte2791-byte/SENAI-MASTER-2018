@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\bin\Debug\netcoreapp2.1\Senai.For.Exercicio6.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\bin\Debug\netcoreapp2.1\Senai.For.Exercicio6.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\bin\Debug\netcoreapp2.1\Senai.For.Exercicio6.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\bin\Debug\netcoreapp2.1\Senai.For.Exercicio6.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\bin\Debug\netcoreapp2.1\Senai.For.Exercicio6.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\obj\Debug\netcoreapp2.1\Senai.For.Exercicio6.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\obj\Debug\netcoreapp2.1\Senai.For.Exercicio6.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\obj\Debug\netcoreapp2.1\Senai.For.Exercicio6.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\obj\Debug\netcoreapp2.1\Senai.For.Exercicio6.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\obj\Debug\netcoreapp2.1\Senai.For.Exercicio6.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.For.Exercicio6\obj\Debug\netcoreapp2.1\Senai.For.Exercicio6.pdb

@@ -1,0 +1,183 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Raleway';    
+}
+
+/*MENU SUPERIOR*/
+.top-bar{
+    width: 100%;
+    height: auto;
+    background-color: #066BCD;
+    display: flex;
+    
+}
+
+.logo{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    margin-left: .8em;
+    padding: .2em;
+}
+.menu{
+    flex: 3;
+
+}
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.menu ul li{
+    flex: 1;
+    text-align: center;
+}
+.menu ul a{
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    padding: 0.8em 2em;
+}
+.menu ul p{
+    color: #000;
+    text-decoration: none;
+    font-size: 1.5em;
+    padding: 0.8em 2em;
+}
+
+/*BANNER*/
+.banner{
+    background-image: url(../imagens/banner-novo.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.banner-text{
+    color: #000;
+    text-align: center;
+}
+.banner-text h2{
+    font-size: 2.2em;
+    letter-spacing: .1em;
+    text-shadow: 0 0 5px #fff;
+    text-transform: uppercase;
+}
+
+.banner-text p{
+    font-size: 1.3em;
+    text-shadow: 0 0 7px #fff;
+    padding: 2em;
+    letter-spacing: .2em;
+}
+
+
+/*PLANOS*/
+.planos{
+    text-align: center;
+    width: 100%;
+    padding: 2em;
+    background-color: #066BCD;
+}
+.planos h2{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 2em;
+    letter-spacing: .1em;
+    padding: .5em;
+    font-weight: bold;
+}
+
+.planos-itens{
+    display: flex;
+    padding: 2em;
+    justify-content: space-around;
+}
+.planos-item{
+    max-width: 300px;
+}
+
+.planos-item p{
+    padding-top: 2em;
+    color: #fff;
+    text-shadow: 0 0 10px #000;
+}
+
+.planos-item h3{
+    font-size: 1.5em;
+    padding: 0.5em;
+    text-transform: uppercase;
+    color: #fff;
+    letter-spacing: .1em;
+}
+
+/*ESTILIZANDO BACKGROUND-PLANOS*/
+.quadrado{
+    width: 350px;
+    height: 500px;
+    background-image: url(../imagens/background-image.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    border: 5px solid #4A7DF0;
+    border-radius: 6px;
+}
+.opacity{
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 350px;
+    display: flex;
+    justify-content: center;
+
+}
+
+/*CONTATO*/
+.contato{
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    background-image: url(../imagens/background-contact.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.contato h2{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    letter-spacing: .1em;
+    padding: .5em;
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+.fullscreen{
+    height: 100vh;
+}
+.quebra{
+    width: 100%;
+    height: 12px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quebra img{
+    width: 50px;
+    height: 50px;
+    transform: translateY(-7px);
+}

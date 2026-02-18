@@ -1,0 +1,10 @@
+namespace Senai.Vetor.Exercicio1.Classes
+{
+    public class Usuario
+
+    {
+        public string Nome {get; set;}
+        public int Idade {get; set;}
+        public string Endereco {get; set;}
+    }
+}

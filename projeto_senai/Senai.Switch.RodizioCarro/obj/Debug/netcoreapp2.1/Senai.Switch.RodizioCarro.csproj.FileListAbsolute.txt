@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\bin\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\bin\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\bin\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\bin\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\bin\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\obj\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\obj\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\obj\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\obj\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\obj\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Switch.RodizioCarro\obj\Debug\netcoreapp2.1\Senai.Switch.RodizioCarro.pdb

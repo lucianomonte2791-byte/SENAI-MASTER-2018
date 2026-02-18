@@ -1,0 +1,512 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Raleway';    
+}
+
+/*MENU SUPERIOR*/
+.top-bar{
+    width: 100%;
+    height: auto;
+    background-color: #0979E6;
+    display: flex;
+    
+}
+
+.logo{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    margin-left: .8em;
+    padding: .2em;
+}
+.menu{
+    flex: 3;
+
+}
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.menu ul li{
+    flex: 1;
+    text-align: center;
+}
+.menu ul a{
+    color: #000;
+    border-radius: 3px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    padding: 1.4em 2em;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+.menu ul a:hover{
+    background-color: rgba(6, 18, 177, 0.377);
+    box-shadow: 0px 1px 5px #000;
+    }
+.menu ul p{
+    color: #000;
+    text-decoration: none;
+    font-size: 1.5em;
+    padding: 0.8em 2em;
+}
+
+/*BANNER*/
+.banner{
+    background-image: url(../imagens/banner-novo.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.banner-text{
+    color: #000;
+    text-align: center;
+}
+.banner-text h2{
+    font-size: 2.2em;
+    letter-spacing: .1em;
+    text-shadow: 0 0 5px #fff;
+    text-transform: uppercase;
+}
+
+.banner-text p{
+    font-size: 1.3em;
+    text-shadow: 0 0 7px #fff;
+    padding: 2em;
+    letter-spacing: .2em;
+}
+
+
+/*PLANOS*/
+.planos{
+    text-align: center;
+    width: 100%;
+    padding: 2em;
+    background-color: #0979E6;
+}
+.planos h2{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 2em;
+    letter-spacing: .1em;
+    padding: .5em;
+    font-weight: bold;
+}
+
+.planos-itens{
+    display: flex;
+    padding: 2em;
+    justify-content: space-around;
+}
+.planos-item{
+    max-width: 300px;
+}
+
+.planos-item p{
+    padding-top: 2em;
+    color: #fff;
+    text-shadow: 0 0 10px #000;
+}
+
+.planos-item h3{
+    font-size: 1.5em;
+    padding: 0.5em;
+    text-transform: uppercase;
+    color: #fff;
+    letter-spacing: .1em;
+}
+
+/*ESTILIZANDO BACKGROUND-PLANOS*/
+.quadrado{
+    width: 350px;
+    height: 500px;
+    background-image: url(../imagens/background-image.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    border: 5px solid #000;
+    border-radius: 6px;
+}
+.opacity{
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 350px;
+    display: flex;
+    justify-content: center;
+
+}
+
+/*SEÇÃO CONTATO*/
+.contato{
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    background-image: url(../imagens/background-contact.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.contato h2{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    letter-spacing: .1em;
+    padding: .5em;
+    font-weight: bold;
+}
+
+/*ICONES E BOTÕES*/
+.redes-sociais{
+    margin-top: 100px;
+}
+
+.icons{
+    flex: 3;
+
+}
+.icons ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.icons ul li{
+    flex: 1;
+    text-align: center;
+}
+.icons ul a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    padding: 0.8em 2em;
+}
+
+
+.icons-text{
+    flex: 3;
+
+}
+.icons-text ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.icons-text ul li{
+    flex: 1;
+    text-align: center;
+}
+.icons-text ul a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-shadow: 0 0 3px #fff;
+    font-size: 1em;
+    padding: 0.8em 2em;
+}
+
+/*CONFIGS*/
+.fullscreen{
+    height: 100vh;
+}
+.quebra{
+    width: 100%;
+    height: 12px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quebra img{
+    width: 50px;
+    height: 50px;
+    transform: translateY(-7px);
+}
+
+
+/*LARGURA ATÉ 1050px*/
+@media screen and (max-width:1050px){
+    .logo{
+        flex: 1;
+        display: flex;
+        justify-content: space-between;
+        margin-left: .8em;
+        margin-top: 1.7em;
+        width: 55px;
+        height: 70px;
+    }
+
+    .planos h2{
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 1.7em;
+        letter-spacing: .1em;
+        padding: .5em;
+        font-weight: bold;
+    }
+    
+    .planos-itens{
+        display: flex;
+        padding: 1.5em;
+        justify-content: space-around;
+    }
+    .planos-item{
+        max-width: 250px;
+    }
+    .planos-item img{
+        width: 50px;
+        height: 65px;
+    }
+    
+    .planos-item p{
+        padding-top: 1.7em;
+        color: #fff;
+        text-shadow: 0 0 10px #000;
+        font-size: 14px;
+    }
+    
+    .planos-item h3{
+        font-size: 1.2em;
+        padding: 0.5em;
+        text-transform: uppercase;
+        color: #fff;
+        letter-spacing: .1em;
+    }
+
+    .quadrado{
+        width: 300px;
+        height: 450px;
+        background-image: url(../imagens/background-image.jpg);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        border: 5px solid #000;
+        border-radius: 6px;
+    }
+    .opacity{
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 350px;
+        display: flex;
+        justify-content: center;
+    }
+}
+
+/*LARGURA ATÉ 910px */
+@media screen and (max-width:910px){
+    .logo{
+        flex: 1;
+        display: flex;
+        justify-content: space-between;
+        margin-left: .8em;
+        margin-top: 1em;
+        width: 50px;
+        height: 70px;
+    }
+    .planos h2{
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 1.5em;
+        letter-spacing: .1em;
+        padding: .5em;
+        font-weight: bold;
+    }
+    
+    .planos-itens{
+        display: flex;
+        padding: 2em;
+        justify-content: space-around;
+    }
+    .planos-item{
+        max-width: 200px;
+    }
+    .planos-item img{
+        width: 45px;
+        height: 50px;
+    }
+    
+    .planos-item p{
+        padding-top: .2em;
+        color: #fff;
+        text-shadow: 0 0 10px #000;
+        font-size: 12px;
+    }
+    
+    .planos-item h3{
+        font-size: 1.2em;
+        padding: 0.5em;
+        text-transform: uppercase;
+        color: #fff;
+        letter-spacing: .1em;
+    }
+
+    .quadrado{
+        width: 250px;
+        height: 400px;
+        background-image: url(../imagens/background-image.jpg);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        border: 5px solid #000;
+        border-radius: 6px;
+    }
+    .opacity{
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 350px;
+        display: flex;
+        justify-content: center;
+    }
+    .menu ul a{
+        color: #000;
+        border-radius: 3px;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: 1em;
+        padding: 1.4em 2em;
+        transition: background-color 0.3s, box-shadow 0.3s;
+    }
+    .menu ul p{
+        color: #000;
+        text-decoration: none;
+        font-size: 1em;
+        padding: 0.8em 2em;
+    }
+    .contato h2{
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 1.2em;
+        letter-spacing: .1em;
+        padding: .5em;
+        font-weight: bold;
+    }
+    .icons-text ul a{
+        color: #fff;
+        text-decoration: none;
+        text-transform: uppercase;
+        text-shadow: 0 0 3px #fff;
+        font-size: .8em;
+        padding: 0.8em 2em;
+    }
+    .banner-text h2{
+        font-size: 1.8em;
+        letter-spacing: .1em;
+        text-shadow: 0 0 5px #fff;
+        text-transform: uppercase;
+    }
+    
+    .banner-text p{
+        font-size: 1.1em;
+        text-shadow: 0 0 7px #fff;
+        padding: 2em;
+        letter-spacing: .2em;
+        width: 600px;
+    }
+    
+}
+/*LARGURA ATÉ 450px*/
+@media screen and (max-width:450px){
+    .logo{
+        flex: 1;
+        display: flex;
+        justify-content: space-between;
+        margin-left: .8em;
+        margin-top: 1em;
+        width: 83px;
+        height: 75px;
+    }
+    .top-bar{
+        flex-direction: column;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .menu{
+        flex-direction: column;
+    }
+    .menu ul a{
+        color: #000;
+        border-radius: 3px;
+        text-align: center;
+        text-decoration: none;
+        text-transform: uppercase;
+        font-size: .9em;
+        padding: 1.4em .5em;
+        transition: background-color 0.3s, box-shadow 0.3s;
+    }
+    .banner-text h2{
+        font-size: 1.3em;
+    }
+    .banner-text p{
+        font-size: .9em;
+        text-shadow: 0 0 9px #fff;
+        padding: 2em;
+        letter-spacing: .2em;
+        width: 450px;
+    }
+    
+    .planos h2{
+        color: #fff;
+        text-transform: uppercase;
+        font-size: 1.5em;
+        letter-spacing: .1em;
+        padding: .1em;
+        font-weight: bold;
+    }
+    
+    .planos-itens{
+        display: flex;
+        align-items: center;
+        padding: .3em;
+        justify-content: space-around;
+        flex-direction: column;
+    }
+    .planos-item{
+        max-width: 200px;
+    }
+    .planos-item img{
+        width: 45px;
+        height: 0px;
+    }
+    
+    .planos-item p{
+        padding-top: .2em;
+        color: #fff;
+        text-shadow: 0 0 10px #000;
+        font-size: 9px;
+    }
+    
+    .planos-item h3{
+        font-size: 1em;
+        padding: 0.5em;
+        text-transform: uppercase;
+        color: #fff;
+        letter-spacing: .1em;
+    }
+
+    .quadrado{
+        width: 200px;
+        height: 200px;
+        background-image: url(../imagens/background-image.jpg);
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        border: 5px solid #000;
+        border-radius: 6px;
+    }
+    .opacity{
+        background-color: rgba(0, 0, 0, 0.5);
+        width: 350px;
+        display: flex;
+        justify-content: center;
+    }
+}
+

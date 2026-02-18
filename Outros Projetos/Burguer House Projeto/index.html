@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger House - The Best of the World</title>
+    <style>
+        *{
+            box-sizing: border-box; /*Garante que ao adicionar o padding o elemento escale para dentro*/
+            font-family: 'Rockwell';
+            margin: 0;
+            padding: 0;
+        }
+        .topo{
+            width: 1366px; /*Isto e a largura*/
+            height: 50px; /*Isto e a altura*/
+            background: brown; /*Isto e a cor de fundo*/
+            margin: 0 auto; /*centralizando*/
+        }
+        .menu ul{
+            list-style-type: none;
+            padding-top: 9px;
+        }
+        .menu li{
+            display: inline;
+            margin: 0 75px 0 75px;
+        }
+        .menu a{
+            text-decoration: none;
+            color: #fff;
+            padding: 9px 50px 15px 50px;
+            font-size: 24px;
+            transition: background-color 0.3s, box-shadow 0.3s;
+        }
+        .menu a:hover{
+        background-color: orange;
+        box-shadow: 0px 1px 5px #999
+        }
+        .container{
+            width: 1366px;
+            height: auto;
+            margin: 0 auto;
+        }
+        .banner{
+            width: 1366px;
+            height: 512px;
+            background: url('imagens/burguer_banner_1.png');
+            background-size: cover;
+            background-position: center;
+
+        }
+        .banner img{
+            margin: 0 auto;
+            display: block;
+            transform: translateY(-32px);
+        }
+        /*Estilizando elementos de texto*/
+        h1{
+            font-size: 64px;
+            }
+        h2{
+            font-size: 56px;
+            text-align: center;
+            }
+        h3{
+            font-size: 36px;
+            }
+        h4{
+            font-size: 30px;
+            }
+        h5{
+            font-size: 24px;
+            }
+        h6{
+            font-size: 18px;
+            }
+
+            /*Aplicando uma regra a varios seletores*/
+            h1, h2, h3, h4, h5, h6{
+                font-weight: 800;
+            }
+
+            /*Configurando espacamento de secoes*/
+        section{
+            margin: 64px 0px;
+        }
+
+        /*Secao: burgers*/
+        #burgers h2{
+            color: #B22021;
+        }
+        /*Estilizando o cardapio*/
+        #cardapioBurger{
+            margin: 72px auto 0px auto;
+            width: 1040px;
+        }
+        #cardapioBurger .preco{
+            color: #B22021;
+            font-size: 32px;
+            font-weight: 750;
+            margin-top: 64px;
+        }
+
+        .cardapio-burger-item{
+            background-color: #FF8B1E;
+            display: inline-block;
+            height: 310px;
+            width: 500px;
+            padding: 15px;
+            color: white;
+        }
+        .cardapio-burger-item h3{
+            text-align: right;
+        }
+
+        .cardapio-imagem{
+            display: inline-block;
+        }
+        .cardapio-imagem img{
+            height: 120px;
+        }
+
+        .cardapio-ingredientes{
+            display: inline-block;
+            font-size: 24px;
+            margin-left: 64px;
+            font-weight: 600;
+        }
+
+        /*Cardapio de shakes*/
+
+        #shakes{
+            height: 330px;
+        }
+
+        #shakes h2{
+            color: #F2AD00;
+        }
+
+        .cardapio-shakes-item ~ .cardapio-shakes-item{
+            margin-left: 12px;
+        }
+
+        #cardapioShakes{
+            margin: auto;
+            width: 964px;
+        }
+
+        .cardapio-shakes-item{
+            background-color: green;
+            color: white;
+            float: left;
+            width: 300px;
+            padding: 12px;
+            text-align: center;
+            margin-top: 56px;
+        }
+
+        .cardapio-shakes-item img{
+            height: 110px;
+        }
+
+        .cardapio-shakes-item h3{
+            font-size: 24px;
+        }
+
+        #cardapioShakes .preco{
+            color: #F2AD00;
+            font-size: 24px;
+            font-weight: 800;
+            text-align: center;
+        }
+
+
+        /*Margens, tamanhos e paddings*/
+        .ma-l.p{margin-left: 26px;}
+        .ma-l-m{margin-left: 36px;}
+        .ma-l-g{margin-left: 72px;}
+
+        .ma-t-p{margin-top: 26px;}
+        .ma-t-m{margin-top: 36px;}
+        .ma-t-g{margin-top: 72px;}
+
+        /*Quebras*/
+
+        .quebra .quadrado{
+            height: 16px;
+            background-color: #B22021;
+        }
+
+        .quebra .circulo{
+            width: 64px;
+            height: 64px;
+            background-color: #B22021;
+            border-radius: 50%;
+            margin: auto;
+            margin-top: -40px;
+        }
+    </style>
+</head>
+<body>
+    <header class="topo">
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="#">BURGERS</a></li>
+                <li><a href="#">SHAKES</a></li>
+                <li><a href="#">ONDE?</a></li>
+            </ul>
+        </nav>
+    </header><!--fim topo-->
+    <main class="container">
+        <div class="banner">
+            <!--Tag de imagem-->
+            <img src="imagens/logo.png" alt="Logotipo da empresa Burger House">
+
+        </div>
+        <!--Desenhando a quebra-->
+        <div class="quebra">
+            <div class="quadrado"></div>
+            <div class="circulo"></div>
+        </div>
+        <section id="burgers">
+            <h2>BURGERS</h2>
+            <!--Cardapio-->
+            <div id="cardapioBurger">
+
+                <!--Linha 1 do cardapio-->
+                <div class="cardapio-linha">
+
+                    <!--Item 1 do cardapio-->
+                    <div class="cardapio-burger-item">
+                        <h3>FATONE</h3>
+
+                        <div class="cardapio-imagem">
+                            <img src="imagens/burguer_1.png" alt="Hamburguer de carne bovina">
+
+                        </div>
+                        <!--Imagem acima-->
+
+                        <div class="cardapio-ingredientes">
+                            <ul>
+                                <li>Carne bovina</li>
+                                <li>Alface</li>
+                                <li>Tomate</li>
+                                <li>Picles</li>
+                            </ul>
+
+                        </div>
+                        <!--Ingredientes acima-->
+                        <p class="preco">R$ 19,90</p>
+                    </div>
+
+                    <!--Item 2 do cardapio-->
+                    <div class="cardapio-burger-item ma-l-m">
+                        <h3>FATONE</h3>
+
+                        <div class="cardapio-imagem">
+                                <img src="imagens/burguer_2.png" alt="Hamburguer de carne bovina">
+    
+                            </div>
+                            <!--Imagem acima-->
+    
+                            <div class="cardapio-ingredientes">
+                                <ul>
+                                    <li>Carne bovina</li>
+                                    <li>Alface</li>
+                                    <li>Tomate</li>
+                                    <li>Picles</li>
+                                </ul>
+    
+                            </div>
+                            <!--Ingredientes acima-->
+                            <p class="preco">R$ 19,90</p>
+                    </div>
+
+                </div>
+                <!--Linha 2 do cardapio-->
+                <div class="cardapio-linha ma-t-m">
+
+                        <!--Item 1 do cardapio-->
+                        <div class="cardapio-burger-item">
+                                <h3>FATONE</h3>
+
+                                <div class="cardapio-imagem">
+                                    <img src="imagens/burguer_3.png" alt="Hamburguer de carne bovina">
+        
+                                </div>
+                                <!--Imagem acima-->
+        
+                                <div class="cardapio-ingredientes">
+                                    <ul>
+                                        <li>Carne bovina</li>
+                                        <li>Alface</li>
+                                        <li>Tomate</li>
+                                        <li>Picles</li>
+                                    </ul>
+        
+                                </div>
+                                <!--Ingredientes acima-->
+                                <p class="preco">R$ 19,90</p>
+    
+                        </div>
+                        <!--Item 2 do cardapio-->
+                        <div class="cardapio-burger-item ma-l-m">
+                                <h3>FATONE</h3>
+
+                                <div class="cardapio-imagem">
+                                    <img src="imagens/burguer_4.png" alt="Hamburguer de carne bovina">
+        
+                                </div>
+                                <!--Imagem acima-->
+        
+                                <div class="cardapio-ingredientes">
+                                    <ul>
+                                        <li>Carne bovina</li>
+                                        <li>Alface</li>
+                                        <li>Tomate</li>
+                                        <li>Picles</li>
+                                    </ul>
+        
+                                </div>
+                                <!--Ingredientes acima-->
+                                <p class="preco">R$ 19,90</p>
+    
+                        </div>
+    
+                    </div>
+
+
+            </div>
+            <!--fim cardapio burger-->
+        </section>
+        <div class="quebra">
+                <div class="quadrado"></div>
+                <div class="circulo"></div>
+            </div>
+        <section id="shakes">
+            <h2>SHAKES</h2>
+            <div id="cardapioShakes">
+                <div class="cardapio-shakes-item">
+                    <h3>CHOCOLATE DREAM</h3>
+                    <img src="imagens/shake_1.png" alt="Milkshake chocolate dream">
+                    <p class="preco">R$ 7,50</p>
+                </div>
+                <!--Fim do item cardapio-->
+                <div class="cardapio-shakes-item">
+                        <h3>CHOCOLATE DREAM</h3>
+                        <img src="imagens/shake_2.png" alt="Milkshake chocolate dream">
+                        <p class="preco">R$ 7,50</p>
+                    </div>
+                    <!--Fim do item2 cardapio-->
+                    <div class="cardapio-shakes-item">
+                            <h3>CHOCOLATE DREAM</h3>
+                            <img src="imagens/shake_3.png" alt="Milkshake chocolate dream">
+                            <p class="preco">R$ 7,50</p>
+                        </div>
+                        <!--Fim do item3 cardapio-->
+            </div>
+            <!--Fim do cardapio shakes-->
+        </section>
+        <span style="clear: both; display: block;"></span>
+        <div class="quebra">
+                <div class="quadrado"></div>
+                <div class="circulo"></div>
+            </div>
+        <p>Ufa</p>
+        <!--fim secao shakes-->
+    </main>
+</body>
+</html>

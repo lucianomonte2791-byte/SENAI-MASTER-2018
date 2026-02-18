@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioGarrafa\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioGarrafa.pdb

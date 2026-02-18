@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\bin\Debug\netcoreapp2.1\Senai.CodingDojo.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\bin\Debug\netcoreapp2.1\Senai.CodingDojo.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\bin\Debug\netcoreapp2.1\Senai.CodingDojo.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\bin\Debug\netcoreapp2.1\Senai.CodingDojo.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\bin\Debug\netcoreapp2.1\Senai.CodingDojo.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\obj\Debug\netcoreapp2.1\Senai.CodingDojo.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\obj\Debug\netcoreapp2.1\Senai.CodingDojo.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\obj\Debug\netcoreapp2.1\Senai.CodingDojo.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\obj\Debug\netcoreapp2.1\Senai.CodingDojo.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\obj\Debug\netcoreapp2.1\Senai.CodingDojo.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.CodingDojo\obj\Debug\netcoreapp2.1\Senai.CodingDojo.pdb

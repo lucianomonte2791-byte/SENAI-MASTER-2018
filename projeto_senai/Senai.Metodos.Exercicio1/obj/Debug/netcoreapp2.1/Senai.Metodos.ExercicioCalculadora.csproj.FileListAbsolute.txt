@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\bin\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_senai\Senai.Metodos.ExercicioCalculadora\obj\Debug\netcoreapp2.1\Senai.Metodos.ExercicioCalculadora.pdb

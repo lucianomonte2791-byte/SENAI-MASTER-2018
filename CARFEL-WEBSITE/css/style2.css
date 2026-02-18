@@ -1,0 +1,325 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Raleway';
+}
+
+/*MENU SUPERIOR*/
+.top-bar{
+    width: 100%;
+    height: auto;
+    background-color: #0979E6;
+    display: flex;
+}
+
+.logo{
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    margin-left: .8em;
+    padding: .2em;
+}
+.menu{
+    flex: 3;
+
+}
+.menu ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.menu ul li{
+    flex: 1;
+    text-align: center;
+}
+.menu ul a{
+    color: #000;
+    border-radius: 3px;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    padding: 1.4em 2em;
+    transition: background-color 0.3s, box-shadow 0.3s;
+}
+.menu ul a:hover{
+    background-color: rgba(6, 18, 177, 0.377);
+    box-shadow: 0px 1px 5px #000;
+    }
+
+.menu ul p{
+    color: #000;
+    text-decoration: none;
+    font-size: 1.5em;
+    padding: 0.8em 2em;
+}
+
+/*SEÇÃO HISTÓRIA*/
+.nossa-historia{
+    text-align: center;
+    background-image: url(../imagens/background-historia.jpg);
+    background-position: center;
+    background-size: cover;
+    height: auto;
+}
+.nossa-historia h2{
+    color: #fff;
+    font-size: 2em;
+    text-transform: uppercase;
+    transform: translateY(25px);
+    text-shadow: 0 0 2px #000;
+}
+
+
+.historia-cont{
+   
+    text-align: center;
+    padding: 5em;
+}
+.historia-cont img{
+    border: 3px solid #000;
+    border-radius: 5px;
+}
+
+.historia-cont p{
+    width: 500px;
+    margin-left: 428px;
+    padding: 2em;
+    color: #fff;
+    text-shadow: 0 0 2px #000;
+}
+
+/*GALERIA*/
+.galeria{
+    height: 70vh;
+    text-align: center;
+    padding-top: 2em;
+}
+.galeria h2{
+    padding: .5em;
+    text-transform: uppercase;
+    font-size: 1.7em;
+}
+
+.fotos-cima{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.fotos-cima img{
+    padding: .5em;
+    width: 350px;
+    height: 200px; 
+}
+
+
+.fotos-baixo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.fotos-baixo img{
+    padding: .5em;
+    width: 350px;
+    height: 200px;
+}
+
+
+/*SEÇÃO CONTATO*/
+.contato{
+    width: 100%;
+    height: 400px;
+    text-align: center;
+    background-image: url(../imagens/background-contact.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.contato h2{
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.5em;
+    letter-spacing: .1em;
+    padding: .5em;
+    font-weight: bold;
+}
+
+/*ICONES E BOTÕES*/
+
+.redes-sociais{
+    margin-top: 100px;
+}
+
+.icons{
+    flex: 3;
+
+}
+.icons ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.icons ul li{
+    flex: 1;
+    text-align: center;
+}
+.icons ul a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    padding: 0.8em 2em;
+}
+
+
+.icons-text{
+    flex: 3;
+
+}
+.icons-text ul{
+    list-style-type: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+.icons-text ul li{
+    flex: 1;
+    text-align: center;
+}
+.icons-text ul a{
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    text-shadow: 0 0 3px #fff;
+    font-size: 1em;
+    padding: 0.8em 2em;
+}
+
+/*CONFIGS*/
+.fullscreen{
+    height: 100vh;
+}
+.quebra{
+    width: 100%;
+    height: 12px;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.quebra img{
+    width: 50px;
+    height: 50px;
+    transform: translateY(-7px);
+}
+
+
+@media screen and (max-width:1050px){
+    .logo{
+        flex: 1;
+        display: flex;
+        justify-content: space-between;
+        margin-left: .8em;
+        margin-top: 1.7em;
+        width: 55px;
+        height: 70px;
+    }
+    .nossa-historia{
+        text-align: center;
+        background-image: url(../imagens/background-historia.jpg);
+        background-position: center;
+        background-size: cover;
+        height: auto;
+    }
+    .nossa-historia h2{
+        color: #fff;
+        font-size: 1.7em;
+        text-transform: uppercase;
+        transform: translateY(25px);
+        text-shadow: 0 0 2px #000;
+    }
+    
+    .historia-cont{
+        text-align: center;
+        padding: 5em;
+    }
+    .historia-cont img{
+        border: 3px solid #000;
+        border-radius: 5px;
+    }
+    
+    .historia-cont p{
+        width: 500px;
+        margin-left: 196px;
+        padding: 2em;
+        color: #fff;
+        text-shadow: 0 0 2px #000;
+    }
+
+    .fotos-cima img{
+        width: 300px;
+        height: 170px;
+    }
+    .fotos-baixo img{
+        width: 300px;
+        height: 170px;
+    }
+}
+
+/*LARGURA ATÉ 910px*/
+@media screen and (max-width: 910px){
+    .logo{
+        flex: 1;
+        display: flex;
+        justify-content: space-between;
+        margin-left: .8em;
+        margin-top: 1em;
+        width: 50px;
+        height: 70px;
+    }
+    .nossa-historia{
+        text-align: center;
+        background-image: url(../imagens/background-historia.jpg);
+        background-position: center;
+        background-size: cover;
+        height: auto;
+    }
+    .nossa-historia h2{
+        color: #fff;
+        font-size: 1.7em;
+        text-transform: uppercase;
+        transform: translateY(25px);
+        text-shadow: 0 0 2px #000;
+    }
+    
+    .historia-cont{
+        
+        text-align: center;
+        padding: 5em;
+    }
+    .historia-cont img{
+        border: 3px solid #000;
+        border-radius: 5px;
+    }
+    
+    .historia-cont p{
+        width: 500px;
+        margin-left: 103px;
+        padding: 2em;
+        color: #fff;
+        text-shadow: 0 0 2px #000;
+    }
+    .galeria h2{
+        font-size: 1.5em;
+    }
+    .fotos-cima img{
+        width: 270px;
+        height: 160px;
+    }
+    .fotos-baixo img{
+        width: 270px;
+        height: 160px;
+    }
+}

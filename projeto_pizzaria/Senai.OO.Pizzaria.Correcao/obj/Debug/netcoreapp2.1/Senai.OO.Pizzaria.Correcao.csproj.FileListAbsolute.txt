@@ -1,0 +1,11 @@
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\bin\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.deps.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\bin\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.runtimeconfig.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\bin\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.runtimeconfig.dev.json
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\bin\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\bin\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.pdb
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\obj\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.csprojAssemblyReference.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\obj\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.csproj.CoreCompileInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\obj\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.AssemblyInfoInputs.cache
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\obj\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.AssemblyInfo.cs
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\obj\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.dll
+C:\Users\47822980807\OneDrive\SENAI\projeto_pizzaria\Senai.OO.Pizzaria.Correcao\obj\Debug\netcoreapp2.1\Senai.OO.Pizzaria.Correcao.pdb
